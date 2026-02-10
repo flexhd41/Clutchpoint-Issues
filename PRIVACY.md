@@ -102,9 +102,9 @@ However, we respect all users' privacy rights:
 
 If you have questions or concerns about this Privacy Policy, please contact us:
 
-**Email:** [Your Email Address]
+**Email:** support@nexusrealms.de
 
-**GitHub Issues:** [https://github.com/yourusername/clutchpoint/issues](https://github.com/yourusername/clutchpoint/issues)
+**GitHub Issues:** [https://github.com/flexhd41/Clutchpoint-Issues/issues](https://github.com/flexhd41/Clutchpoint-Issues/issues)
 
 ## Disclaimer
 
