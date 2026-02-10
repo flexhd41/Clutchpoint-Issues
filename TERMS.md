@@ -127,9 +127,9 @@ If you download the App from the Apple App Store, you acknowledge and agree that
 
 ## 15. Governing Law
 
-These Terms are governed by the laws of [Your Jurisdiction], without regard to its conflict of law provisions.
+These Terms are governed by the laws of Germany, without regard to its conflict of law provisions.
 
-Any disputes arising from these Terms or the App shall be resolved in the courts of [Your Jurisdiction].
+Any disputes arising from these Terms or the App shall be resolved in the courts of Germany.
 
 ## 16. Severability
 
@@ -143,9 +143,9 @@ These Terms constitute the entire agreement between you and Clutchpoint regardin
 
 For questions about these Terms, please contact us:
 
-**Email:** [Your Email Address]
+**Email:** support@nexusrealms.de
 
-**GitHub Issues:** [https://github.com/yourusername/clutchpoint/issues](https://github.com/yourusername/clutchpoint/issues)
+**GitHub Issues:** [https://github.com/yourusername/Clutchpoint-issues/issues](https://github.com/yourusername/Clutchpoint-issues/issues)
 
 ---
 
